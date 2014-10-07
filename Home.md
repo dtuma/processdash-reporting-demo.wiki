@@ -28,7 +28,7 @@ Next, take a look at the source code for the demo to see how the reports work. H
   * Detailed information about the database is given here: http://www.processdash.com/tpdw 
   * Javadoc API documentation for the database object model is provided here:  http://www.processdash.com/static/tpdw-data-api/index.html
 
-## Publishing and Sharing Your Custom Reports
+## Publishing Custom Reports Within Your Organization
 
 If you develop reports that you would like to share with others in your organization, this is easy to accomplish; just make use of the [template search path](http://www.processdash.com/static/help/frame.html?DashboardFindsFiles.search) feature provided by the Team Dashboard. 
 
@@ -40,3 +40,9 @@ If two WAR files with the same ID appear in the template search path, the dashbo
 * When you are developing enhancements to your WAR, you can assign a higher version number to the development snapshot that you deploy on your local computer. This will allow your local development snapshot to be preferred over the WAR that has been published to the rest of the organization via the template search path.
 
 When you use the `Dash-Pkg-` attributes, your WAR's name and version will be displayed on the "Help > About > Configuration" tab. Clicking the "More Details..." link at the bottom of that tab will also tell you the filesystem path of the WAR that was selected by the template search path mechanism. This information can be helpful for troubleshooting purposes if an individual is not seeing your custom reports, or if they are seeing an older version of your WAR.
+
+## Sharing Custom Reports
+
+If you build a custom report that your organization finds useful, it is very likely that other organizations might find the report useful, too. Since the Process Dashboard is an open source application, we welcome everyone to share their reports with the rest of the Process Dashboard community.
+
+Please feel free to contribute other reports via [pull requests](../pulls) or by [contacting the Process Dashboard development team](mailto:processdash-devel@lists.sourceforge.net) directly.
