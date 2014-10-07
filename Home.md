@@ -43,6 +43,6 @@ When you use the `Dash-Pkg-` attributes, your WAR's name and version will be dis
 
 ## Sharing Custom Reports
 
-If you build a custom report that your organization finds useful, it is very likely that other organizations might find the report useful, too. Since the Process Dashboard is an open source application, we welcome everyone to share their reports with the rest of the Process Dashboard community.
+If you build a custom report that your organization finds useful, it is very likely that other organizations might find the report useful too. Since the Process Dashboard is an open source application, we welcome everyone to share their reports with the rest of the Process Dashboard community.
 
 Please feel free to contribute other reports via [pull requests](../pulls) or by [contacting the Process Dashboard development team](mailto:processdash-devel@lists.sourceforge.net) directly.
