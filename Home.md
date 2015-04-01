@@ -11,7 +11,7 @@ In this way, the Team Dashboard is much more than a data collection and analysis
 This github repository provides a demonstration of several simple reports. To try them out, take these steps:
 
 1. [Download the code](../archive/master.zip) for this demonstration project, or check out the code using git.
-2. Use [maven](http://maven.apache.org/) to compile the code and build a WAR file.
+2. Use [maven](http://maven.apache.org/) to compile the code and build a WAR file: `mvn package`
 3. Open a Team Dashboard and choose "Help > About Process Dashboard > Configuration."
 4. The Configuration tab will include a paragraph stating that "Dashboard add-ons will also be read from the following directory..." Find that directory on your hard drive, creating it if it does not exist.
 5. Copy the WAR file (created in step 2) into that directory.
