@@ -66,7 +66,7 @@ If you've written a custom reporting add-on in the past, you'll need to take the
 5. Copy the new WAR file into your local Templates directory.
 6. Close and restart the Team Dashboard. Choose "Help > About > Configuration" and scroll to the bottom of the tab.
 7. Look for a table of red text advising that your plugin has been rejected. Click the name of your add-on, press the "Approve Add-ons from this Signer" button, and restart the Team Dashboard.
-8. After validating the functionality of your add-on, [share the updated file](#publishing-custom-reports-within-your-organization) with others in your organization as appropriate.
+8. After validating the functionality of your add-on, [share the updated file](#publishing-custom-reports-within-your-organization) with others in your organization as appropriate. They will also need to [approve your add-on](#add-on-trust) for use by Process Dashboard 2.7.
 
 ## Sharing Custom Reports
 
