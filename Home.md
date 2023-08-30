@@ -11,11 +11,12 @@ In this way, the Team Dashboard is much more than a data collection and analysis
 This github repository provides a demonstration of several simple reports. To try them out, take these steps:
 
 1. [Download the code](../archive/master.zip) for this demonstration project, or check out the code using git.
-2. Use [maven](http://maven.apache.org/) to compile the code and build a WAR file: `mvn package`
-3. Open a Team Dashboard and choose "Help > About Process Dashboard > Configuration."
-4. The Configuration tab will include a paragraph stating that "Dashboard add-ons will also be read from the following directory..." Find that directory on your hard drive, creating it if it does not exist.
-5. Copy the WAR file (created in step 2) into that directory.
-6. Close and restart the Team Dashboard.
+2. Create a keypair for code signing by running the `generate-signing-key.bat` batch file in the project directory. (You can also use the `keytool` program in your Java SDK directly if you prefer, or if you are not building on Windows.) You will be prompted to enter your name, organization, and other details to write into the code signing key. 
+3. Use [maven](http://maven.apache.org/) to compile the code and build a WAR file: `mvn package`
+4. Open a Team Dashboard and choose "Help > About Process Dashboard > Configuration."
+5. The Configuration tab will include a paragraph stating that "Dashboard add-ons will also be read from the following directory..." Find that directory on your hard drive, creating it if it does not exist.
+6. Copy the WAR file (created in step 2) into that directory.
+7. Close and restart the Team Dashboard.
 
 Each Team and Master Project will now include an item in the list of reports called "Reporting Demonstrations." Click this option to open the example and explore the various reports.
 
