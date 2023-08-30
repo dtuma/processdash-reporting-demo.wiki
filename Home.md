@@ -57,11 +57,11 @@ They can do this by opening the Team Dashboard, choosing "Help > About > Configu
 
 ## Upgrading to Process Dashboard 2.7
 
-If you've written a custom reporting add-on in the past, you'll need to take these steps to make it compatible with the new trust mechanism in Process Dashboard 2.7:
+If you've written a custom reporting add-on in the past, you'll need to take these steps to make it compatible with the [new trust mechanism](#add-on-trust) in Process Dashboard 2.7:
 
-1. Retrieve the latest files from this git repository, to include `pom.xml` and `generate-signing-key.bat`. Merge changes into your customized `pom.xml` file if necessary.
+1. Retrieve the latest files from this git repository, to include `pom.xml` and `generate-signing-key.bat`. Merge [these changes](https://github.com/dtuma/processdash-reporting-demo/commit/47bdce8804254efc5d6f8e59c698c502d8029082#diff-9c5fb3d1b7e3b0f54bc5c4182965c4fe1f9023d449017cece3005d3f90e8e4d8) into your customized `pom.xml` file if necessary.
 2. Create a keypair for code signing by running the `generate-signing-key.bat` batch file in the project directory. (You can also use the `keytool` program in your Java SDK directly if you prefer, or if you are not building on Windows.) You will be prompted to enter your name, organization, and other details to write into the code signing key.
-3. Increment the version number at the top of your pom.xml file. (This will cause your newly signed add-on to receive a higher `Dash-Pkg-Version` and be preferred over the older, unsigned file.)
+3. Increment the `<version>` number at the top of your `pom.xml` file. (This will cause your newly signed add-on to receive a higher `Dash-Pkg-Version` and be preferred over the older, unsigned file.)
 4. Rebuild your add-on by typing `mvn clean package`
 5. Copy the new WAR file into your local Templates directory.
 6. Close and restart the Team Dashboard. Choose "Help > About > Configuration" and scroll to the bottom of the tab.
