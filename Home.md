@@ -11,14 +11,13 @@ In this way, the Team Dashboard is much more than a data collection and analysis
 This github repository provides a demonstration of several simple reports. To try them out, take these steps:
 
 1. [Download the code](../archive/master.zip) for this demonstration project, or check out the code using git.
-2. Create a keypair for code signing by running the `generate-signing-key.bat` batch file in the project directory. (You can also use the `keytool` program in your Java SDK directly if you prefer, or if you are not building on Windows.) You will be prompted to enter your name, organization, and other details to write into the code signing key. 
+2. Create a keypair for code signing by running the `generate-signing-key.bat` batch file in the project directory. (You can also use the `keytool` program in your Java SDK directly if you prefer, or if you are not building on Windows.) You will be prompted to enter your name, organization, and other details to write into the code signing key.
 3. Use [maven](http://maven.apache.org/) to compile the code and build a WAR file: `mvn package`
 4. Open a Team Dashboard and choose "Help > About Process Dashboard > Configuration."
 5. The Configuration tab will include a paragraph stating that "Dashboard add-ons will also be read from the following directory..." Find that directory on your hard drive, creating it if it does not exist.
 6. Copy the WAR file (created in step 2) into that directory.
 7. Close and restart the Team Dashboard.
-8. When the Team Dashboard reopens, visit http://localhost:3000/control/showPackage?pkgId=reportDemo and click the button to "Approve Add-ons from this Signer."
-9. Close and restart the Team Dashboard one last time.
+8. If you are running version 2.7 or higher of the Team Dashboard, visit http://localhost:3000/control/showPackage?pkgId=reportDemo and click the "Approve Add-ons from this Signer" button. Then close and restart the Team Dashboard one last time.
 
 Each Team and Master Project will now include an item in the list of reports called "Reporting Demonstrations." Click this option to open the example and explore the various reports.
 
@@ -39,7 +38,7 @@ Next, take a look at the source code for the demo to see how the reports work. H
 
 If you develop reports that you would like to share with others in your organization, this is easy to accomplish; just make use of the [template search path](http://www.processdash.com/static/help/frame.html?DashboardFindsFiles.search) feature provided by the Team Dashboard. 
 
-When you take this approach, it is wise to add new attributes (beginning with `Dash-Pkg-`) to the `META-INF/MANIFEST.MF` file in your WAR file; see the `pom.xml` file in this project for an example. These attributes allow you to tag the WAR as a Team Dashboard add-on with a given name, ID, and version number. 
+Before you begin sharing an add-on, it is wise to edit the `Dash-Pkg-*` attributes in the `pom.xml` file. These attributes allow you to tag the WAR as a Team Dashboard add-on with a given name, ID, and version number that are specific to your custom report development efforts.
 
 If two WAR files with the same ID appear in the template search path, the dashboard will use the one with the highest version number. This versioning strategy can be helpful in several ways:
 
@@ -47,6 +46,14 @@ If two WAR files with the same ID appear in the template search path, the dashbo
 * When you are developing enhancements to your WAR, you can assign a higher version number to the development snapshot that you deploy on your local computer. This will allow your local development snapshot to be preferred over the WAR that has been published to the rest of the organization via the template search path.
 
 When you use the `Dash-Pkg-` attributes, your WAR's name and version will be displayed on the "Help > About > Configuration" tab. Clicking the "More Details..." link at the bottom of that tab will also tell you the filesystem path of the WAR that was selected by the template search path mechanism. This information can be helpful for troubleshooting purposes if an individual is not seeing your custom reports, or if they are seeing an older version of your WAR.
+
+### Add-on Trust
+
+Add-ons can contain custom executable code. To prevent their use as a vector for malware, Process Dashboard 2.7 and higher will reject add-ons unless they are signed by a recognized certificate. (Earlier versions of the dashboard used a different security mechanism to block dangerous code without requiring signatures. But that mechanism is incompatible with recent versions of Java, so signatures have been adopted going forward.)
+
+The [instructions above](#trying-out-the-demonstration-reports) helped you to generate a personal code signing certificate, and arrange for it to be trusted by the Process Dashboard on your computer. Other people in your organization will need to trust your certificate as well before they can use your add-on with Process Dashboard 2.7 and up.
+
+They can do this by opening the Team Dashboard, choosing "Help > About > Configuration," and scrolling to the bottom of the tab. If they are using Process Dashboard 2.7, they may see a section in red text advising them that your plugin has been rejected. If so, they should click the name of your add-on, press the "Approve Add-ons from this Signer" button, and restart the Team Dashboard.
 
 ## Sharing Custom Reports
 
