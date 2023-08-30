@@ -17,6 +17,8 @@ This github repository provides a demonstration of several simple reports. To tr
 5. The Configuration tab will include a paragraph stating that "Dashboard add-ons will also be read from the following directory..." Find that directory on your hard drive, creating it if it does not exist.
 6. Copy the WAR file (created in step 2) into that directory.
 7. Close and restart the Team Dashboard.
+8. When the Team Dashboard reopens, visit http://localhost:3000/control/showPackage?pkgId=reportDemo and click the button to "Approve Add-ons from this Signer."
+9. Close and restart the Team Dashboard one last time.
 
 Each Team and Master Project will now include an item in the list of reports called "Reporting Demonstrations." Click this option to open the example and explore the various reports.
 
