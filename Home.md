@@ -45,7 +45,7 @@ If two WAR files with the same ID appear in the template search path, the dashbo
 * If WAR files get copied around to many different places, you can use this to help ensure that people in your organization receive the most recent version of your WAR.
 * When you are developing enhancements to your WAR, you can assign a higher version number to the development snapshot that you deploy on your local computer. This will allow your local development snapshot to be preferred over the WAR that has been published to the rest of the organization via the template search path.
 
-When you use the `Dash-Pkg-` attributes, your WAR's name and version will be displayed on the "Help > About > Configuration" tab. Clicking the "More Details..." link at the bottom of that tab will also tell you the filesystem path of the WAR that was selected by the template search path mechanism. This information can be helpful for troubleshooting purposes if an individual is not seeing your custom reports, or if they are seeing an older version of your WAR.
+When you use the `Dash-Pkg-` attributes, your WAR's name and version will be displayed on the "Help > About > Configuration" tab. Clicking the "More Details..." link at the bottom of that tab will also tell you the filesystem path of the WAR that was selected by the template search path mechanism. This information can be helpful for troubleshooting if an individual is not seeing your custom reports, or if they are seeing an older version of your WAR.
 
 ### Add-on Trust
 
