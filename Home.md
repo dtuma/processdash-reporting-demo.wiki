@@ -55,6 +55,19 @@ The [instructions above](#trying-out-the-demonstration-reports) helped you to ge
 
 They can do this by opening the Team Dashboard, choosing "Help > About > Configuration," and scrolling to the bottom of the tab. If they are using Process Dashboard 2.7, they may see a section in red text advising them that your plugin has been rejected. If so, they should click the name of your add-on, press the "Approve Add-ons from this Signer" button, and restart the Team Dashboard.
 
+## Upgrading to Process Dashboard 2.7
+
+If you've written a custom reporting add-on in the past, you'll need to take these steps to make it compatible with the new trust mechanism in Process Dashboard 2.7:
+
+1. Retrieve the latest files from this git repository, to include `pom.xml` and `generate-signing-key.bat`. Merge changes into your customized `pom.xml` file if necessary.
+2. Create a keypair for code signing by running the `generate-signing-key.bat` batch file in the project directory. (You can also use the `keytool` program in your Java SDK directly if you prefer, or if you are not building on Windows.) You will be prompted to enter your name, organization, and other details to write into the code signing key.
+3. Increment the version number at the top of your pom.xml file. (This will cause your newly signed add-on to receive a higher `Dash-Pkg-Version` and be preferred over the older, unsigned file.)
+4. Rebuild your add-on by typing `mvn clean package`
+5. Copy the new WAR file into your local Templates directory.
+6. Close and restart the Team Dashboard. Choose "Help > About > Configuration" and scroll to the bottom of the tab.
+7. Look for a table of red text advising that your plugin has been rejected. Click the name of your add-on, press the "Approve Add-ons from this Signer" button, and restart the Team Dashboard.
+8. After validating the functionality of your add-on, [share the updated file](#publishing-custom-reports-within-your-organization) with others in your organization as appropriate.
+
 ## Sharing Custom Reports
 
 If you build a custom report that your organization finds useful, it is very likely that other organizations might find the report useful too. Since the Process Dashboard is an open source application, we welcome everyone to share their reports with the rest of the Process Dashboard community.
