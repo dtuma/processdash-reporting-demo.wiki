@@ -59,7 +59,7 @@ Other people in your organization will need to trust your certificate as well be
 2. If they are using Process Dashboard 2.7, they may see a section in red text advising them that your plugin has been rejected.
 3. If so, they should click the name of your add-on, press the "Approve Add-ons from this Signer" button, and restart the Team Dashboard.
 
-These steps will approve the add-on for use, along with any other add-ons you sign in the future with the same certificate. So if you use a consistent certificate for your add-on development work, people in your organization will only need to take these steps once.
+These steps will approve the add-on for use on their computer, along with any other add-ons you sign in the future with the same certificate. So if you use a consistent certificate for your add-on development work, people in your organization will only need to take these steps once.
 
 ## Upgrading to Process Dashboard 2.7
 
