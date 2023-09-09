@@ -51,9 +51,15 @@ When you use the `Dash-Pkg-` attributes, your WAR's name and version will be dis
 
 Add-ons can contain custom executable code. To prevent their use as a vector for malware, Process Dashboard 2.7 and higher will reject add-ons unless they are signed by a recognized certificate. (Earlier versions of the dashboard used a different security mechanism to block dangerous code without requiring signatures. But that mechanism is incompatible with recent versions of Java, so signatures have been adopted going forward.)
 
-The [instructions above](#trying-out-the-demonstration-reports) helped you to generate a personal code signing certificate, and arrange for it to be trusted by the Process Dashboard on your computer. Other people in your organization will need to trust your certificate as well before they can use your add-on with Process Dashboard 2.7 and up.
+The [instructions above](#trying-out-the-demonstration-reports) helped you to generate a personal code signing certificate, and arrange for it to be trusted by the Process Dashboard on your computer.
 
-They can do this by opening the Team Dashboard, choosing "Help > About > Configuration," and scrolling to the bottom of the tab. If they are using Process Dashboard 2.7, they may see a section in red text advising them that your plugin has been rejected. If so, they should click the name of your add-on, press the "Approve Add-ons from this Signer" button, and restart the Team Dashboard.
+Other people in your organization will need to trust your certificate as well before they can use your add-on with Process Dashboard 2.7 and up. They can do this by following these steps:
+
+1. Opening the Team Dashboard, choosing "Help > About > Configuration," and scrolling to the bottom of the tab.
+2. If they are using Process Dashboard 2.7, they may see a section in red text advising them that your plugin has been rejected.
+3. If so, they should click the name of your add-on, press the "Approve Add-ons from this Signer" button, and restart the Team Dashboard.
+
+These steps will approve the add-on for use, along with any other add-ons you sign in the future with the same certificate. So if you use a consistent certificate for your add-on development work, people in your organization will only need to take these steps once.
 
 ## Upgrading to Process Dashboard 2.7
 
